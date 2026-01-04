@@ -1,0 +1,25 @@
+{
+  "name": "sharehub-india",
+  "version": "1.0.0",
+  "description": "ShareHub India - A web app powered by Capacitor",
+  "main": "index.js",
+  "scripts": {
+    "build": "flutter build web",
+    "sync": "npx cap sync",
+    "copy": "npx cap copy",
+    "open": "npx cap open"
+  },
+  "keywords": [
+    "capacitor",
+    "flutter",
+    "web"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/cli": "^6.0.0"
+  },
+  "devDependencies": {}
+}
+
